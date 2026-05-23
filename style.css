@@ -1,0 +1,206 @@
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('war.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      padding-top: 60px;
+    }
+
+    .menu-topo {
+      font-family: 'MedievalSharp', cursive;
+      background-color: #421b1b;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+
+    .menu-topo ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .menu-topo li {
+      margin: 0;
+    }
+
+    .menu-topo a {
+      display: block;
+      padding: 15px 20px;
+      color: rgb(233, 213, 213);
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .menu-topo a:hover {
+      background-color: #555;
+    }
+
+    .joana-secao {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+      max-width: 900px;
+      margin: 40px auto;
+      border-radius: 15px;
+      background-color: rgba(255, 242, 184, 0.788);
+    }
+
+    .joana-secao2 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+      max-width: 900px;
+      margin: 20px auto;
+      border-radius: 15px;
+      background-color: rgba(255, 242, 184, 0.788);
+    }
+
+    .joana-texto {
+      flex: 1;
+      padding-right: 20px;
+      font-size: 1.3rem;
+      font-family: 'MedievalSharp', cursive;
+      color: #333;
+    }
+
+    .joana-imagem img {
+      max-width: 300px;
+      height: auto;
+      max-width: 250px;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.61);
+      border-radius: 8px;
+    }
+
+    h2 {
+      font-family: 'MedievalSharp', cursive;
+      color: #632525;
+    }
+
+
+
+    .citacao {
+      font-family: 'MedievalSharp', cursive;
+      text-align: center;
+      font-size: 1.5rem;
+      color: #632525;
+      margin: 20px;
+    }
+
+    .carousel-simple {
+      position: relative;
+      max-width: 900px;
+      margin: 40px auto;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.5s ease;
+    }
+
+    .carousel-track img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      display: block;
+    }
+
+
+    .carousel-btn {
+      background-color: #913939;
+      color: #fff8dc;
+      border: none;
+      font-size: 2rem;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 1;
+    }
+
+    .carousel-btn:hover {
+      background-color: #632525;
+    }
+
+    .carousel-item {
+      position: relative;
+      flex: 0 0 100%;
+    }
+
+    .carousel-text {
+      position: absolute;
+      bottom: 20px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      color: #fff8dc;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 10px;
+      font-family: 'MedievalSharp', cursive;
+      font-size: 1.2rem;
+    }
+
+
+
+    #prev {
+      left: 10px;
+    }
+
+    #next {
+      right: 10px;
+    }
+
+
+
+    footer {
+      background-color: rgba(255, 242, 184, 0.788);
+      color: #632525;
+      text-align: center;
+      padding: 5px 0;
+      font-size: 15px;
+      font-family: 'MedievalSharp', cursive;
+      position: relative;
+      bottom: 0;
+      width: 100%;
+      margin-top: 40px;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .footer-column {
+      flex: 1;
+      margin: 10px;
+      min-width: 150px;
+    }
+
+    @media (max-width: 600px) {
+      .footer-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+
+    a {
+      color: #913939;
+      text-decoration: underline;
+    }

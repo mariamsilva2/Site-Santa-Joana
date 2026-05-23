@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre</title>
+  <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('war.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      padding-top: 60px;
+    }
+
+    .menu-topo {
+      font-family: 'MedievalSharp', cursive;
+      background-color: #421b1b;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+
+    .menu-topo ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .menu-topo li {
+      margin: 0;
+    }
+
+    .menu-topo a {
+      display: block;
+      padding: 15px 20px;
+      color: rgb(233, 213, 213);
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .menu-topo a:hover {
+      background-color: #555;
+    }
+
+
+    .joana-secao {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+      max-width: 900px;
+      margin: 40px auto;
+      border-radius: 15px;
+      background-color: rgba(255, 242, 184, 0.788);
+    }
+
+    .joana-topo {
+      display: block;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+
+    .joana-texto {
+      display: block;
+      padding-right: 20px;
+      font-size: 1.3rem;
+      font-family: 'MedievalSharp', cursive;
+      color: #333;
+    }
+
+    .joana-texto2 {
+      flex: 2;
+      padding-right: 20px;
+      font-size: 1.3rem;
+      font-family: 'MedievalSharp', cursive;
+      color: #333;
+    }
+
+    .joana-imagem img {
+      display: block;
+      max-width: 650px; 
+      height: auto;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.61);
+      border-radius: 8px;
+    }
+
+
+    .joana-imagem2 img {
+      max-width: 600px;
+      height: auto; 
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.61);
+      border-radius: 8px;
+      align-self: center;
+    }
+
+    h2 {
+      font-family: 'MedievalSharp', cursive;
+      color: #632525;
+    }
+
+    h1 {
+      font-family: 'MedievalSharp', cursive;
+      color: #632525;
+    }
+
+    .citacao {
+      font-family: 'MedievalSharp', cursive;
+      text-align: center;
+      font-size: 1.5rem;
+      color: #632525;
+      margin: 20px;
+    }
+
+    .joana-secao2 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+      max-width: 900px;
+      margin: 20px auto;
+      border-radius: 15px;
+      background-color: rgba(255, 242, 184, 0.788);
+    }
+
+    footer {
+      background-color: rgba(255, 242, 184, 0.788);
+      color: #632525;
+      text-align: center;
+      padding: 5px 0;
+      font-size: 15px;
+      font-family: 'MedievalSharp', cursive;
+      position: relative;
+      bottom: 0;
+      width: 100%;
+      margin-top: 40px;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .footer-column {
+      flex: 1;
+      margin: 10px;
+      min-width: 150px;
+    }
+
+    @media (max-width: 600px) {
+      .footer-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    a {
+      color: #913939;
+      text-decoration: underline;
+    }
+
+    .texto-map {
+      color: #f0b8b8;
+      text-decoration: underline;
+    }
+
+    .galeria-joana {
+      max-width: 900px;
+      margin: 40px auto;
+      text-align: center;
+      font-family: 'MedievalSharp', cursive;
+      color: #632525;
+    }
+
+    .galeria-joana h2 {
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+    }
+
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .galeria-item {
+      background-color: rgba(255, 242, 184, 0.788);
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .galeria-item:hover {
+      transform: scale(1.05);
+    }
+
+    .galeria-item img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .galeria-legenda {
+      padding: 10px;
+      font-size: 1rem;
+      background-color: #913939;
+      color: #fff8dc;
+    }
+
+    .joana-texto3 {
+      font-size: 1.2rem;
+      color: #333;
+      margin-top: 20px;
+      font-family: 'MedievalSharp', cursive;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="menu-topo">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="oracoes.html">Orações</a></li>
+        <li><a href="milagres.html">Milagres</a></li>
+        <li><a href="curiosidades.html">Curiosidades</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="joana-secao">
+    <h1>História de Santa Joana d'Arc: Virgem e Mártir</h1>
+    <div class="joana-topo">
+      <div class="joana-texto">
+        <h2>Sua infância e adolescência</h2>
+        <p>
+          Joana d’Arc nasceu dia 6 de janeiro de 1412 em Domrémy, na região de Lorena. Ela é filha de humildes
+          camponeses
+          conhecidos por serem excelentes cristãos, sua infancia foi marcada pela <a
+            href="https://pt.wikipedia.org/wiki/Guerra_dos_Cem_Anos">Guerra dos Cem anos</a> , que assolava a França.
+          Joana,
+          viveu uma vida santa desde cedo, sendo uma exemplar católica mesmo quando criança e dedicando seu tempo à
+          costura e tecelagem. A jovem menina não foi ensinada à ler nem à escrever, mas foi ensinada à amar Deus acima
+          de todas as coisas.
+          Quando
+          ela completou treze anos, Joana começou a escutar vozes místicas e desde então desenvolveu sua vida
+          espiritual. Durante
+          três anos o arcanjo São Miguel, Santa Catarina de Alexandria e Santa Margarida de Antioquia, pediram-lhe
+          para libertar a França e consagrar o rei (na epóca, o Delfim) na cidade de Reims. Sua primeira resposta à
+          esse chamado foi intensificar sua vida de oração e fazer um voto de castidade, conservando sua virgindade e
+          pureza
+          pelo amor à Jesus, como uma verdadeira serva de Deus.
+          Entretanto, Joana demorou cerca de quatro anos para ir de fato até o Delfim, até que um dia ela cedeu às vozes
+          divinas e decidiu
+          com muita coragem e fé, seguir a missão que Deus lhe confiava, se entregando totalmente à divina providência.
+        </p>
+      </div> <br>
+      <div class="joana-imagem">  <center>
+        <img src="img/santajoana.jpg"
+          alt="Imagem de Santa Joana d’Arc">
+        <p class="joana-texto3">Imagem de Santa Joana d’Arc e São Miguel</p> </center>  
+      </div>
+    </div>
+    <div class="joana-texto2">
+      <h2>Seus veneráveis feitos</h2>
+      Aos dezesseis anos, obedecendo às vozes santas, ela se apresentou em Chinon ao
+      Delfim (título que designava
+      o
+      primogênito do rei da França, herdeiro do trono), o futuro Carlos VII, e lhe contou sobre as vozes que ela
+      escutou.
+      Buscando testar a veracidade de suas palavras, o Delfim se escondeu entre seus cortesãos, mas Joana foi
+      diretamente até seu encontro,
+      reconhecendo-o imediatamente. Impressionado, porém duvidoso, Carlos levou Joana à Poitiers para passar por um
+      exame
+      teológico, com a finalidade de examinar sua intenções. Após examiná-la, foi determinado que ela era apenas uma boa
+      católica, sem más
+      intenções. a Joana fez ao Delfim três profecias: os ingleses iriam levantar o
+      cerco de Orleaes, o rei seria consagrado em Reims e Paris entraria no domínio real de Carlos. Percebendo a
+      autenticidade
+      das paalvras de Joana, Carlos lhe deu um exército para libertar Orleaes das mãos dos ingleses, mas
+      quando
+      adentrou ao exército Joana viu as imoralidades e os graves pecados que ali eram cometidos, então expulsou as
+      prostitutas presentes no local e exigiu que, a Santa missa fosse celebrada e antes da batalha todos se
+      confessassem. Em
+      maio de 1429, ela partiu vestida de armadura e segurando um estandarte, do qual estava escrito os nomes de Jesus e
+      Maria, assim
+      libertou em oito dias Orleaes, que estava
+      sitiada desde há sete meses. Durante a batalha, a jovem liderava o exército como uma comandante nata, suas ordens
+      eram certeiras
+      e estratégicas, apesar de sua origem humilde, Joana parecia ter a experiência de um grande guerreiro, o
+      que mostra a sobrenaturalidade de sua sabedoria militar, concedida pelo Deus Altissímo para que Joana libertasse
+      a França. Ela era dotada de prudência e modéstia mesmo
+      durante os confrontos,
+      exalando santidade em meio ao campo de batalha e sendo amada por seus companheiros. Joana, apelidada a donzela de
+      Orleaes retorna a Reims, liberando cada uma das cidades
+      na sua passagem. Em 1429 Carlos é consagrado rei da França em Reims. Joana vai então tentar libertar Paris porém
+      fracassa. Em 1430 Joana, abandonada pelo rei, torna-se prisioneira na cidade de Compiegne pelos Borguinhões e
+      depois vendida aos ingleses. Durante um ano, ela foi mantida em prisão, passando por tentativas de abuso vindas
+      dos
+      guardas.
+      </p>
+    </div>
+    <div class="joana-topo">
+      <div class="joana-texto">
+        <h2>O julgamento</h2>
+        <p>
+          A jovem menina demonstrou coragem e heroísmo ao conservar sua pureza, mesmo diante das investidas dos
+          soldados, que dia e noite tentavam tirá-la. Em 1431, ela foi entregue aos ingleses por Carlos VII, que se
+          deixou corromper pelo poder. Então, ocorreu o processo de Joana d’Arc em Ruão, conduzido por um tribunal
+          religioso — um grande julgamento
+          solene presidido por dois juízes eclesiásticos: o bispo Pierre Cauchon (que faleceu excomungado) e o
+          inquisidor Jean le Maistre.
+          Porém, em vez de ser julgada segundo a reta justiça, os bispos que a julgaram foram corrompidos pelo dinheiro
+          e pelo poder, realizando um julgamento desonesto e interesseiro.
+          Os inquisidores tentaram de todas as formas encontrar crimes na Donzela de Orleans, armando ciladas teológicas
+          para acusá-la de heresia e submetendo-a a situações desrespeitosas.
+        </p>
+      </div>
+      
+    </div>
+    <div class="joana-texto2">
+      <p>Acusaram Joana de ser uma prostituta, mas ao realizarem uma vistoria em seu corpo, nada encontraram que
+        comprovasse tal acusação, pois em uma de suas conversas com São Miguel, ela havia prometido guardar sua
+        virgindade e viver uma vida casta. Tentaram fazê-la renegar suas vozes santas, mas Joana permaneceu firme em sua
+        fé e
+        em sua missão.
+        Certa vez, perguntaram a Joana se ela estava em estado de graça, acreditando que, se ela confirmasse,
+        seria considerada presunçosa; e se negasse, seria vista como herege. Mas,
+        dotada de sabedoria, Joana respondeu aos inquisidores: "Se eu não estiver, que Deus me coloque lá; e se
+        estou, que Deus assim me mantenha. Eu deveria ser a criatura mais triste
+        do mundo se soubesse que não estava em Sua graça.". O julgamento durou vários meses, sendo presidido por
+        homens corruptos e interesseiros, que obedeciam às ordens dos ingleses ao invés da verdadeira justiça.
+      </p>
+      <h2>Condenação e martírio</h2>
+      <p>
+        Ela foi acusada de bruxaria e condenada como herege traidora, sua pena era ser queimada viva em praça
+        pública. Apesar da acusação de heresia, Joana recebeu os sacramentos pela manhã antes de sua execução. No dia 30
+        de maio de 1431,a Donzela de Orleans foi levada ao Mercado Velho (Vieux-Marché) de
+        Rouen para sua execução, seus "crimes" foram lidos públicamente, e momentos antes de seu martírio Joana pediu
+        para
+        segurar uma cruz durante sua morte, e um dos
+        soldados locais deu-lhe uma cruz improvisada feita com o próprio lenho de sua fogueira, Joana a beijou e a
+        segurou
+        em seu peito. Santa Joana deveria ter sido entregue como uma pessoa comum, passando pelo oficial de justiça de
+        Rouen, mas
+        a corrupção do julgamento e desonestidade de seus acusadores a fizeram ser entregue de forma direta aos
+        ingleses. Por fim, fez um último pedido:
+        "Segure o crucifixo diante dos meus olhos para que eu possa vê-lo até que eu morra." e um dos sacerdotes
+        presentes segurou uma cruz processional diante dela. Joana d’Arc morreu com apenas dezenove anos de idade,
+        e seus restos mortais foram queimados e suas cinzas foram jogadas pelos ingleses no rio Sena, pois sabendo
+        da devoção do povo francês por Joana, eles temiam que houvessem relíquias e homenagens à sua memória.
+        Mas, apesar das tentativas dos ingleses, o coração de Joana d'Arc permaneceu intacto e está
+        Até o fim, o rei Carlos VII nunca interferiu, embora
+        tenha alcançado o trono graças à sua ajuda. Joana morreu queimada viva na
+        praça do Vieux Marché, em Ruão, no dia 30 de maio de 1431.
+        Sob o pedido da mãe de Joana e do papa Calixto III, um processo de reabilitação foi realizado vinte e
+        cinco anos mais tarde. Joana d’Arc foi canonizada em 1920 pelo papa Bento XV.
+      </p>
+    </div> <br>
+    <div class="joana-imagem2">
+        <img src="https://conteudo.imguol.com.br/c/noticias/61/2020/07/21/ilustracao-de-joana-darc-queimada-em-fogueira-em-10-de-maio-de-1431-1595345799684_v2_900x506.jpg" alt="Imagem de Santa Joana d’Arc">
+      <center><p class="joana-texto3">Imagem de Santa Joana d’Arc na fogueira</p></center>
+      </div>
+  </section>
+
+  <div class="joana-secao2">
+    <div class="citacao">
+      <h3>
+        Questionada sobre sua missão, ela respondeu: "... Eu nasci para isso." - Santa Joana d'Arc em Vaucouleurs</h3>
+    </div>
+  </div>
+
+  <section class="joana-secao">
+    <div class="joana-topo">
+      <div class="joana-texto">
+        <h2>Honrosas virtudes</h2>
+        <p>
+          Santa Joana d’Arc é um modelo de santidade e feminilidade católica. Desde sua infância, ela dedicou-se com
+          piedade
+          aos seus afazeres domésticos, cultivando virtudes como a humildade, a prudência e a obediência. Diante de
+          Carlos VII,
+          Santa Joana não temeu o escárnio e a zombaria, mas se comprometeu a cumprir a missão dada por Deus à ela,
+          confiando
+          na providência divina. Antes da batalha, Joana exortava os soldados a agirem com decência e piedade, evitando
+          as ocasiões de pecado e buscando os sacramentos da Santa Igreja. Em meio ao campo de batalha, Joana liderava o
+          exército
+          com suas ordens e estratégias militares, mostrando sua sabedoria e inteligência, dons de Deus concedidos à ela
+          para a vitória
+          da França. Também encorajava os soldados durante os combates, dizendo palavras de fé e esperança, fortelecendo
+          seus companheiros.
+          Durante seu julgamento, Santa Joana não omitiu sua fé e nem a verdade, apesar das ameaças e violencias
+          sofriadas, ela manteve sua pureza
+          e integridade, demonstrando coragem e heroísmo diante dos inquisidores. Momentos antes de morrer, Joana nos
+          mostra que
+          mesmo diante da morte, Cristo é tudo o que nos importa.
+        </p>
+        <p>
+          Nos dias atuais, Santa Joana d’Arc é lembrada por cristãos e não cristãos, o que gerou com o passar do tempo
+          efeitos positivos e negativos. Em muitos casos, distorcem
+          sua história e sua missão, apresentando-a como um simbolo feminista ou uma guerreira secular. Porém, é de suma
+          importancia lembrar que Joana foi até o campo de batalha com o intuito de,
+          obedecer à vontade de Deus e cumprir sua missão divina, e não para promover revoluções políticas ou quebrar
+          tabus. Joana d'Arc quis voltar ao
+          seu vilarejo o mais rápido possível após a libertação de Orléans, demonstrando que sua missão não era buscar
+          glória ou poder, mas sim servir ao Senhor e cumprir a missão dada por Ele.
+          Muitos creem que o uso de armaduras e roupas masculinas por Joana foi uma tentativa de rebeldia, ou talvez uma
+          preferência pessoal, entretanto, essas vestes tinham como finalidade apenas a proteção durante as batalhas, e
+          posteriormente, serviram como proteção para sua pureza em meio às ameaças durante seu julgamento. Também é
+          importante
+          salientar o amor de Joana pela Santa Igreja Católica, ela sempre demonstrou piedade e devoção aos sacramentos,
+          e foi obediente
+          mesmo diante das injustiças cometidas pelos inquisidores, pois Joana sabia que a culpa da corrupção do
+          julgamento não era da Igreja,
+          mas sim dos homens desonestos e imorais que o conduziam.
+        </p> 
+        <div class="joana-imagem2">
+          <center>
+            <img src="martirio.jpg" alt="">
+          </center>
+        </div>
+  </section>
+
+  <section class="galeria-joana">
+    <div class="joana-secao">
+      <h2>Locais Históricos da Vida de Santa Joana d’Arc</h2>
+      <p class="joana-texto">Explore os locais históricos relacionados à vida de Santa Joana d'Arc, desde
+        sua cidade natal até os lugares onde ocorreram eventos significativos em sua jornada.</p>
+    </div>
+    <div class="galeria-grid">
+      <div class="galeria-item">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.46wtyC57IQl01OBlmC78wQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Domrémy">
+        <div class="galeria-legenda"> <a href="https://maps.app.goo.gl/Jc2ukozrZqXyJSe66" class="texto-map">Domrémy La
+            Pucelle</a> – Cidade natal</div>
+      </div>
+      <div class="galeria-item">
+        <img src="https://www.my-loire-valley.com/wp-content/uploads/2019/12/orleans-c-shutterstock-2.jpg" alt="Orléans">
+        <div class="galeria-legenda"><a href="https://maps.app.goo.gl/TcU8SHKMhMGeSXpX6" class="texto-map">Orléans</a> –
+          Vitória decisiva na Guerra dos Cem Anos</div>
+      </div>
+      <div class="galeria-item">
+        <img src="https://s2-casaejardim.glbimg.com/rfjXhfNGpt10iVg01k8zrs7iVJM=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_a0b7e59562ef42049f4e191fe476fe7d/internal_photos/bs/2024/E/B/eV6CbkShGFTuY3z6CnYQ/reims-franca-champanhe-dicas-viagem-turismo-o-que-fazer.jpg" alt="Reims">
+        <div class="galeria-legenda"><a href="https://maps.app.goo.gl/caStgmrYuyj9jaSg9" class="texto-map">Reims</a> –
+          Coroação de Carlos VII</div>
+      </div>
+      <div class="galeria-item">
+        <img src="https://th.bing.com/th/id/R.c58b032ae6fdc9afda4fe52137b21d39?rik=JE%2fXQgWEp2UpUw&pid=ImgRaw&r=0" alt="Compiègne">
+        <div class="galeria-legenda"><a href="https://maps.app.goo.gl/FuWVhffg2UDjfqGU9" class="texto-map">Compiègne</a>
+          – Captura de Joana</div>
+      </div>
+      <div class="galeria-item">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.NwyboS4QVmqMKyya4LWDIAHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Rouen">
+        <div class="galeria-legenda"><a href="https://maps.app.goo.gl/JoJH8RqjWCPAR8MK9" class="texto-map">Rouen</a> –
+          Julgamento e execução</div>
+      </div>
+      <div class="galeria-item">
+        <img src="https://media.istockphoto.com/id/611782600/pt/foto/paris.jpg?s=612x612&w=0&k=20&c=WXSzpdasxleaD1C8m9UcGf0VvOFX2RIAMBz0s4vUa0Q=" alt="Rio Sena">
+        <div class="galeria-legenda"><a href="https://pt.wikipedia.org/wiki/Rio_Sena" class="texto-map">Rio Sena</a> –
+          Onde jogaram suas cinzas</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4>Sobre nós</h4>
+        <p><a href="objetivo.html">Leia mais sobre o objetivo do site</a></p>
+      </div>
+      <div class="footer-column">
+        <h4>Contato</h4>
+        <p>Email: mariamsilva281120@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
